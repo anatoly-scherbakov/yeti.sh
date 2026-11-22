@@ -28,9 +28,9 @@ Software engineer building agentic systems, Linked Data infrastructure, and open
 
     ---
 
-    Develop graph-based data lineage and dependency analysis, BI integrations, and graph data models for database assets and pipelines. Implement and optimise graph queries across Python and Rust.
+    Lead a customer migration project, coordinate directly with the customer, and report on progress.
 
-    Build agentic migration workflows, configure execution constraints and validation feedback, and improve workflow reliability, monitoring and CI/CD.
+    Develop platform features that support the engagement, including agentic migration workflows and validation feedback. Build graph-based data lineage, dependency analysis, and BI integrations; implement and optimise graph queries in Python and Rust.
 
 -   __[RecallMasters](https://recallmasters.com)__ · Engineering Team Lead
 
