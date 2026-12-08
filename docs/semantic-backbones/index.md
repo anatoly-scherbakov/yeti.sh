@@ -197,3 +197,24 @@ A row suggests a correspondence between constructs that serve similar modeling p
 </tbody>
 </table>
 
+## Worked example: Every order has a customer
+
+Take two orders: one linked to a customer & one without a customer. How does each system describe the relationship & detect the missing customer?
+
+=== "Netflix UDA"
+
+    Model orders & customers as `upper:DirectClass` terms. Declare the customer relationship with [`upper:minCount 1`](https://github.com/Netflix-Skunkworks/uda/blob/9627a97fcd972a41ec910be3f928ea7692d38714/uda-intro-blog/onepiece.ttl#L54-L76). The published example does not establish how a violation is checked.
+
+=== "Palantir"
+
+    Define Order & Customer object types with a many-to-one link. The [link cardinality](https://www.palantir.com/docs/foundry/object-link-types/link-type-metadata) describes one versus many; the documentation does not establish that every order must have a customer.
+
+=== "NVIDIA Auto Ontology"
+
+    Map the concepts & relationship to source tables & columns. Record the expected multiplicity & key behavior, then check the source data for missing relationships & cardinality violations. See the [relationship contract](https://github.com/NVIDIA/auto-ontology/blob/main/skills/nvidia-ontology-management/references/modeling.md#relationship-contract).
+
+=== "Neo4j"
+
+    Define Order & Customer nodes & their relationship. Set [`min_count: 1`](https://neo4j.com/docs/ontology-graph-spec/format/reference/relationships/) on the Order end. The specification describes the minimum, but the database [does not enforce it](https://neo4j.com/docs/ontology-graph-spec/format/interoperability/#_shacl_coverage). A separate data check must detect the unlinked order.
+
+For a migration, test both orders in the destination & record which check detects the missing customer.
