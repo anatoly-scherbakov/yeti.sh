@@ -76,14 +76,6 @@ Software engineer building agentic systems, Linked Data infrastructure, and open
 
     Built the command-line interface and overhauled documentation and document loaders for the Python JSON-LD implementation; ongoing maintenance.
 
--   __[iolanta](https://iolanta.tech)__ · Author
-
-    `since Jan 2023` :simple-python:{ title="Python" } :simple-semanticweb:{ title="Linked Data" }
-
-    ---
-
-    Browse and visualize Linked Data.
-
 -   __[sparqld](https://github.com/iolanta-tech/sparqld)__ · Author
 
     :simple-rust:{ title="Rust" } :simple-semanticweb:{ title="SPARQL and Linked Data" }
@@ -92,6 +84,14 @@ Software engineer building agentic systems, Linked Data infrastructure, and open
 
     Built a Rust SPARQL endpoint and Model Context Protocol (MCP) server over RDF files, including JSON-LD and YAML-LD. Keeps the graph updated as files change, exposing read-only queries to AI agents and other SPARQL clients.
 
+-   __[Vitrify](https://vitrify.iolanta.tech/)__ · Author
+
+    :simple-rust:{ title="Rust" } :simple-semanticweb:{ title="SPARQL and Linked Data" }
+
+    ---
+
+    Built a Rust command-line tool that captures SPARQL responses with the exact query & retrieval evidence in [RO-Crates](https://www.researchobject.org/ro-crate/).
+
 -   __[jeeves.sh](https://jeeves.sh)__ · Author
 
     `since Oct 2021` :simple-python:{ title="Python" } :simple-typer:{ title="Typer" }
@@ -99,14 +99,6 @@ Software engineer building agentic systems, Linked Data infrastructure, and open
     ---
 
     Command runner built with Python and Typer; an alternative to GNU Make.
-
--   __[nanopublishing](https://nanopublishing.iolanta.tech)__ · Author
-
-    `since Jan 2026` :material-file-document-multiple-outline:{ title="Nanopublications" } :simple-markdown:{ title="Markdown-LD" } :material-robot-outline:{ title="OpenAI Codex" }
-
-    ---
-
-    Agent skills to craft, validate, and publish [nanopublications](https://nanopub.net/) from Markdown-LD.
 
 </div>
 
@@ -141,6 +133,14 @@ Software engineer building agentic systems, Linked Data infrastructure, and open
 ## :material-book-education-outline: Additional Education
 
 <div class="grid cards cv-history" markdown>
+
+-   __[Wikidata Ontology Course](https://www.wikidata.org/wiki/User_talk:Yeti-on-Tree#Certificate_for_the_Wikidata_Ontology_Course)__
+
+    `2026` :simple-wikidata:{ title="Wikidata" } :simple-semanticweb:{ title="Ontology Engineering" }
+
+    ---
+
+    Course participation led to the creation of [Vitrify](https://vitrify.iolanta.tech/), a SPARQL benchmarking & integration testing tool.
 
 -   __[KGC|Learn](https://www.knowledgegraph.tech/knowledge-graph-learning-program/)__ · KG Builder
 
