@@ -524,6 +524,25 @@
     
   
   
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#worked-example-every-order-has-a-customer" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Worked example: Every order has a customer
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
 </nav>
                   </div>
                 </div>
@@ -728,6 +747,25 @@
 </tr>
 </tbody>
 </table>
+<h2 id="worked-example-every-order-has-a-customer">Worked example: Every order has a customer</h2>
+<p>Take two orders: one linked to a customer &amp; one without a customer. How does each system describe the relationship &amp; detect the missing customer?</p>
+<div class="tabbed-set tabbed-alternate" data-tabs="1:4"><input checked="checked" id="__tabbed_1_1" name="__tabbed_1" type="radio" /><input id="__tabbed_1_2" name="__tabbed_1" type="radio" /><input id="__tabbed_1_3" name="__tabbed_1" type="radio" /><input id="__tabbed_1_4" name="__tabbed_1" type="radio" /><div class="tabbed-labels"><label for="__tabbed_1_1">Netflix UDA</label><label for="__tabbed_1_2">Palantir</label><label for="__tabbed_1_3">NVIDIA Auto Ontology</label><label for="__tabbed_1_4">Neo4j</label></div>
+<div class="tabbed-content">
+<div class="tabbed-block">
+<p>Model orders &amp; customers as <code>upper:DirectClass</code> terms. Declare the customer relationship with <a href="https://github.com/Netflix-Skunkworks/uda/blob/9627a97fcd972a41ec910be3f928ea7692d38714/uda-intro-blog/onepiece.ttl#L54-L76"><code>upper:minCount 1</code></a>. The published example does not establish how a violation is checked.</p>
+</div>
+<div class="tabbed-block">
+<p>Define Order &amp; Customer object types with a many-to-one link. The <a href="https://www.palantir.com/docs/foundry/object-link-types/link-type-metadata">link cardinality</a> describes one versus many; the documentation does not establish that every order must have a customer.</p>
+</div>
+<div class="tabbed-block">
+<p>Map the concepts &amp; relationship to source tables &amp; columns. Record the expected multiplicity &amp; key behavior, then check the source data for missing relationships &amp; cardinality violations. See the <a href="https://github.com/NVIDIA/auto-ontology/blob/main/skills/nvidia-ontology-management/references/modeling.md#relationship-contract">relationship contract</a>.</p>
+</div>
+<div class="tabbed-block">
+<p>Define Order &amp; Customer nodes &amp; their relationship. Set <a href="https://neo4j.com/docs/ontology-graph-spec/format/reference/relationships/"><code>min_count: 1</code></a> on the Order end. The specification describes the minimum, but the database <a href="https://neo4j.com/docs/ontology-graph-spec/format/interoperability/#_shacl_coverage">does not enforce it</a>. A separate data check must detect the unlinked order.</p>
+</div>
+</div>
+</div>
+<p>For a migration, test both orders in the destination &amp; record which check detects the missing customer.</p>
 
 
 

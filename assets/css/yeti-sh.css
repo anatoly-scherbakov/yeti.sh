@@ -81,18 +81,6 @@
     }
 }
 
-/* CV: open-source / standards cards in two columns when space allows */
-@media screen and (min-width: 60em) {
-    .md-typeset .grid.cards.cv-opensource {
-        grid-template-columns: repeat(2, 1fr);
-    }
-}
-
-/* CV: employment, teaching, education stacked vertically */
-.md-typeset .grid.cards.cv-history {
-    grid-template-columns: 1fr;
-}
-
 /* CV: tech skill icons inside cards.
    Material sets `.md-typeset svg { height:auto; max-width:100% }`, which
    lets Font Awesome’s 512×512 viewBoxes expand to the card width. */
